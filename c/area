@@ -1,0 +1,22 @@
+class Area {
+
+    void area(int r) {
+        System.out.println("Circle Area = " + (3.14 * r * r));
+    }
+
+    void area(int l, int b) {
+        System.out.println("Rectangle Area = " + (l * b));
+    }
+
+    void area(double s) {
+        System.out.println("Square Area = " + (s * s));
+    }
+
+    public static void main(String[] args) {
+        Area a = new Area();
+
+        a.area(5);
+        a.area(4, 6);
+        a.area(5.0);
+    }
+}
