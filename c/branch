@@ -1,0 +1,21 @@
+class Student {
+    String name = "Nikhil";
+    int rollNo = 101;
+}
+
+class Branch extends Student {
+    String branchName = "BCA IoT";
+
+    void display() {
+        System.out.println("Name: " + name);
+        System.out.println("Roll No: " + rollNo);
+        System.out.println("Branch: " + branchName);
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Branch b = new Branch();
+        b.display();
+    }
+}
